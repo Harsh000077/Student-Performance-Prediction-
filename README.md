@@ -292,19 +292,7 @@ Predicted Score: 75.34
 
 🧑‍💻 Author
 
-
-
-Your Name
-
-
-
-\- GitHub: https://github.com/your-username
-
-\- LinkedIn: https://linkedin.com/in/your-profile
-
-
-
-\---
+Harsh Kolte
 
 
 
